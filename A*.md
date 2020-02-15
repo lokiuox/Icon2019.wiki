@@ -20,7 +20,11 @@ Per la costruzione del grafo, in particolare gli archi, si interroga la KB e si 
 
 Per la creazione del grafo ci si è assicurati di evitare ambiguità con doppioni utilizzando un insieme. 
 
-Per la funzione di costo di A* somma il peso (funzione implementata in prolog) di ogni arco attraversato e la funzione euristica data dalla norma uno delle coordinate dei punti di arrivo e destinazione.
+Per la funzione di costo di A* si somma il peso (funzione implementata in prolog) di ogni arco attraversato e la funzione euristica data dalla norma uno delle coordinate dei punti di arrivo e destinazione.
+
+Il MPP (Multipath pruning) permette di evitare i cicli. 
+Si è applicato il MPP, attraverso due insiemi, uno dei nodi attraversati ed uno con il percorso scelto. 
+Questo permette di visitare un nodo, trovare i nodi adiacenti e scegliere tra tutti i nodi disponibili il prossimo da percorrere.
 
 
 
