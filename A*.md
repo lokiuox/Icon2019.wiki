@@ -18,5 +18,11 @@ Per la costruzione del grafo, in particolare i vertici, si interroga la KB e si 
 
 Per la costruzione del grafo, in particolare gli archi, si interroga la KB e si costruiscono gli incroci attraverso la procedura collega che determina il collegamento di due incroci attraverso una strada.
 
+Per la creazione del grafo ci si è assicurati di evitare ambiguità con doppioni utilizzando un insieme. 
+
+Per la funzione di costo di A* somma il peso (funzione implementata in prolog) di ogni arco attraversato e la funzione euristica data dalla norma uno delle coordinate dei punti di arrivo e destinazione.
+
+
+
 
 
