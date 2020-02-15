@@ -1,7 +1,7 @@
 L'algoritmo **A*** combina gli algoritmi di ricerca su grafo LCF e BFS, dove per ogni percorso p considera la stima f(p) del suo costo totale (dal nodo di partenza fino al goal), con f(p) = cost(p) + h(p).
 Dove h(p) è una stima del costo minimale dall’ultimo nodo di p fino a un goal.
 
-Si è pensato di utilizzare **A*** perchè i fattori di soddisfacibilità sono rispettati ovvero:
+Si è pensato di utilizzare **A*** perchè i fattori di ammissibilità sono rispettati ovvero:
 - il fattore di ramificazione è finito
 - costi archi > 0 
 - h(n) è ammissibile 
