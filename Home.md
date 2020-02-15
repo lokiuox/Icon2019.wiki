@@ -7,7 +7,9 @@ Si è definito uno scenario dal quale parte la creazione della mappa attraverso 
 
 #### Argomenti inclusi :
 * Prolog: definizione di strada,incrocio e regole stradali
-* Algoritmo di ricerca nel grafo: si è scelto A* con rappresentazione su grafo
+* Algoritmo di ricerca nel grafo: 
+   - si è scelto A* 
+   - Shortest Path 
 * Scambio di conoscenza
 
 ### Pagine di approfondimento
