@@ -10,4 +10,7 @@ Si è definito uno scenario dal quale parte la creazione della mappa attraverso 
 * Algoritmo di ricerca nel grafo: si è scelto A* con rappresentazione su grafo
 * Scambio di conoscenza
 
+### Pagine di approfondimento
+[Prolog definition and usages](https://github.com/lokiuox/Icon2019/wiki/Prolog-definition-and-usages)
+
 
