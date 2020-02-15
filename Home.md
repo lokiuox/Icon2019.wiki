@@ -14,7 +14,9 @@ Si è definito uno scenario dal quale parte la creazione della mappa attraverso 
 
 ### Pagine di approfondimento
 [Prolog definition and usages](https://github.com/lokiuox/Icon2019/wiki/Prolog-definition-and-usages)
+
 [A* Data Structure and Functions definition](https://github.com/lokiuox/Icon2019/wiki/A*)
+
 [Navigator Typologies and Calls flow ](https://github.com/lokiuox/Icon2019/wiki/Navigator)
 
 
