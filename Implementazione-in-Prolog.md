@@ -95,6 +95,7 @@ peso=(lunghezza/velocita_massima)+(lunghezza/velocita_media)+costante_stop+attes
 Ogni singolo fattore viene considerato solo se c’è relativo riscontro nella rappresentazione del grafo mediante il costrutto if then else.
 
 ## Regole di precedenza
+![](https://www.quizpatenteonline.it/images/teoria-patente/ordine-di-precedenza-agli-incroci/destra-veicoli-incrocio-618.jpg)
 
 Nell’incrocio rappresentato,ogni vettura deve domandarsi se occorre dare la precedenza ad ognuna delle altre, considerando sia la sua posizione corrente che la strada verso cui intende dirigersi. Tale criterio è rappresentato dalle porzioni evidenziate in giallo alla destra di ogni automobile.
 Il programma di simulazione,nel dover gestire un incrocio dunque domanderà alla base di conoscenza se la macchina A abbia la precedenza verificando che non debba darla a nessun’altra macchina dell’incrocio e verificando che la macchina considerata non si trovi ad un semaforo rosso.In base alle risposte ricevute determinerà l’ordine di precedenza che gestisce l’incrocio.
