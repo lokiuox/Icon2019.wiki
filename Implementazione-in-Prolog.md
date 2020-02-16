@@ -156,7 +156,7 @@ Il predicato piubreve crea un insieme di liste formate da ogni percorso P con re
 ```
 minimo([F|R],M) :- min(R,F,M).
 ```
-Il predicato minimo prende il primo elemento F di Set e mediante il predicato min lo confronta ricorsivamente con il resto di Set  R per stabilire quale il termine minimo M(?). 
+Il predicato minimo prende il primo elemento F di Set e mediante il predicato min lo confronta ricorsivamente con il resto di Set  R per stabilire quale il termine minimo M. 
 ```
 min([],M,M).
 ```
@@ -166,4 +166,4 @@ Passo base che restituisce M se il resto della lista di Set è vuota.
 min([[P,L]|R],[_,M],Min) :- L < M, !, min(R,[P,L],Min). 
 min([_|R],M,Min) :- min(R,M,Min).
 ```
-Passo ricorsivo: se L è minore di M allora calcolo min tra il [P,L] e il resto della lista R altrimenti esegue la seconda regole sottostante e non considero l’elemento di che precede R e continua calcolare min direttamente da R risparmiando in termini di computazione(?)
+Passo ricorsivo: se L è minore di M allora calcolo min tra il [P,L] e il resto della lista R altrimenti esegue la seconda regole sottostante e non considero l’elemento di che precede R e continua calcolare min direttamente da R risparmiando in termini di computazione.
