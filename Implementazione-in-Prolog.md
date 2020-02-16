@@ -75,7 +75,8 @@ contamacchine(L,N):- findall(X,strada_corrente(X,L),Y),conta(Y,N).
 ```
 Il predicato contamacchine trova mediante findall la lista di macchine nella strada considerata e ne conta il numero
 ```
-velocitamedia(L,D):- findall(X,strada_corrente(X,L),Y),contamacchine(L,N),somma(Y,C),D is /(C,N).
+velocitamedia(L,D):- findall(X,strada_corrente(X,L),Y),
+                     contamacchine(L,N),somma(Y,C),D is /(C,N).
 ```
 Il predicato velocitamedia calcola la media aritmetica delle velocita delle macchine nella strada considerata.
 ```
@@ -90,7 +91,10 @@ peso(L,X):-
 ```
 Il predicato peso effettua il calcolo del peso associato alla strada secondo la formula:
 ```
-peso=(lunghezza/velocita_massima)+(lunghezza/velocita_media)+costante_stop+attesa_rosso
+peso=(lunghezza/velocita_massima)+
+     (lunghezza/velocita_media)+
+     costante_stop+
+     attesa_rosso
 ```
 
 Ogni singolo fattore viene considerato solo se c’è relativo riscontro nella rappresentazione del grafo mediante il costrutto if then else.
@@ -111,7 +115,9 @@ precedenza(A,B) :-
 	prossima_strada(A,Rn),
 	strada_corrente(A,Ra),
 	strada_corrente(B,Rb),
-	((stop(Ra), \+(stop(Rb))-> true;fail) ; (rosso(Ra), \+(rosso(Rb))-> true;fail) ; (\+(stop(Ra)),\+(rosso(Ra))->true;fail)),
+	((stop(Ra), \+(stop(Rb))-> true;fail) ; 
+         (rosso(Ra), \+(rosso(Rb))-> true;fail) ;
+         (\+(stop(Ra)),\+(rosso(Ra))->true;fail)),
 	\+(A=B),
 	(rosso(Rb)-> fail;true),
 	(stop(Rb)-> fail;true),
