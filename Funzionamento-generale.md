@@ -32,7 +32,7 @@ Si sono fornite più implementazioni per l’interfaccia `INavigator` associabil
  + ? `NavigatorIDA*`: implementazione basata su IDA*
 
 ### Scambio di informazioni
-Si è definita una sottoclasse di automobili in grado di scambiarsi informazioni (`com.patterson.entity.CarIE`). Quando due automobili di questo tipo si avvicinano ciascuna invia all'altra informazioni (codificate in Prolog) relative alla posizione e alla velocità correnti (? o raccolte ad intervalli di tempo regolari) insieme a tutte le altre informazioni ricevute in precedenza da altre macchine. Tali informazioni verranno usate per ridefinire in Prolog i pesi delle strade (usati dagli algoritmi di pathfinding) in modo da tener conto del traffico.
+Si è definita una sottoclasse di automobili in grado di scambiarsi informazioni (`com.patterson.entity.CarIE`). Quando due automobili di questo tipo si avvicinano ciascuna invia all'altra informazioni (codificate in Prolog) relative alle proprie posizioni e velocità correnti (raccolte ad intervalli di tempo regolari) insieme a tutte le altre informazioni ricevute in precedenza da altre macchine. Tali informazioni verranno usate per ridefinire in Prolog i pesi delle strade (usati dagli algoritmi di pathfinding) in modo da tener conto del traffico.
 
 Ogni informazione scambiata è rappresentata come un “pacchetto” (classe `com.patterson.utility.Packet`, sottoclasse di `Knowledgebase`), ossia una piccola base di conoscenza alla quale è associato un TTL, ossia un intervallo di tempo oltre il quale è scartata.
 
