@@ -1,3 +1,4 @@
+# KnowledgeBase
 La KB scritta in prolog è interrogata attraverso la libreria swi-prolog la quale ci permette di eseguire le query all'interno del java. Questa classe è l'unico punto di comunicazione con la KB.
 
 La classe KnoledgeBase si occupa appunto di effettuare la query all'interno della KB consultata e interpretare i risultati sia per rispote booleane che per dati (stringhe e numeri). Le query possono essere scritte come nell'inteprete o attraverso classi opportune che definiscono atomi o variabili.
