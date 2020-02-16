@@ -1,3 +1,4 @@
+# Implementazione in Prolog
 Il programma di simulazione ricostruisce la struttura del grafo rappresentante le strade e gli incroci con annesse macchine,semafori,limiti stradali e stop mediante una loro rappresentazione sotto forma di base di conoscenza che viene dinamicamente interrogata per ricostruire lo stato e per aggiornarlo in circostanze come gli scambi di conoscenza.
 Di seguito ne è rappresentata la struttura e le funzioni.
 
