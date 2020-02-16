@@ -1,3 +1,4 @@
+# Navigator
 L'implementazione di A* è utilizzata dal navigator elemento fondamentale per guidare l'auto all'interno del mondo.
 
 Si è pensato di sviluppare due tipologie di navigatori, con e senza scambio di conoscenza fra le auto.
